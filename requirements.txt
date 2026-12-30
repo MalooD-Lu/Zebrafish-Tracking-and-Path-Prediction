@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+matplotlib
+torch
+PyQt5
+openpyxl
+tensorflow
+keras
